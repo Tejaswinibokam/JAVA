@@ -1,0 +1,28 @@
+import java.util.*;
+public class Main{
+  public static void main(String[] args){
+    ArrayList<ArrayList<String>> sathya=new ArrayList<>();
+    ArrayList<String> cse=new ArrayList<>();
+    cse.add("99");
+    cse.add("Teju");
+    cse.add("Chennai");
+    ArrayList<String> ece=new ArrayList<>();
+    ece.add("90");
+    ece.add("Ram");
+    ece.add("tambaram");
+    ArrayList<String> it=new ArrayList<>();
+    it.add("80");
+    it.add("Raju");
+    it.add("Neyveli");
+    sathya.add(cse);
+    sathya.add(ece);
+    sathya.add(it);
+    System.out.println(sathya);
+    System.out.printf("%-10s %-10s %-10s%n","MARK","NAME","AREA");
+    System.out.println("-------------------------------------");
+    for(ArrayList<String> x : sathya) {
+      System.out.printf("%-10s %-10s %-10s%n",x.get(0),x.get(1),x.get(2));
+    }
+
+  }
+}
